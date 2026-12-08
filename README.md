@@ -8,6 +8,11 @@ One left click keys a scene over your program, one right click takes it off.
 
 ![Downstream Keyer dock with thumbnail view](docs/dsk-dock.png)
 
+![OBS Studio with the Downstream Keyer dock](docs/dsk-screenshot.png)
+
+*The dock in the full OBS window (demo content). The dimmed dock on the left is [SceneWall](https://github.com/studiokrause/SceneWall),
+a separate plugin that shows all your scenes as live thumbnails.*
+
 > This is a fork of [**Downstream Keyer**](https://github.com/exeldro/obs-downstream-keyer) by [**Exeldro**](https://github.com/exeldro).
 > All credit for the original plugin goes to Exeldro.
 
@@ -47,13 +52,6 @@ With the **Tie** (lock) box ticked, a click does not change the DSK until you sw
 
 It **replaces** the original Downstream Keyer (same module name, compatible settings).
 The `.pdb` file on the releases page is optional debug symbols.
-
-## In the full OBS window
-
-![OBS Studio with the Downstream Keyer dock](docs/dsk-screenshot.png)
-
-*Demo content. The dimmed dock on the left is [SceneWall](https://github.com/studiokrause/SceneWall),
-a separate plugin that shows all your scenes as live thumbnails.*
 
 ## Performance
 
